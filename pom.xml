@@ -186,8 +186,8 @@
 		<!-- CODE COVERAGE -->
  		    <plugin>
  		        <groupId>org.jacoco</groupId>
- 		        <artifactId>jacoco-maven-plugin</artifactId>
- 		        <version>0.8.14</version>
+				<artifactId>jacoco-maven-plugin</artifactId>
+				<version>0.8.14</version>
  		        <executions>
  		            <execution>
  		                <id>jacoco-initialize</id>
